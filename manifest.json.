@@ -1,0 +1,21 @@
+
+{
+  "id": "./",
+  "name": "EDULINK",
+  "short_name": "EDULINK",
+  "description": "Application complète de gestion scolaire mult établissements - MKSALA TECHNOLOGIES",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F5E6A8",
+  "theme_color": "#F5E6A8",
+  "icons": [
+    {
+      "src": "https://placehold.co/512x512/png?text=EDULINK",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
